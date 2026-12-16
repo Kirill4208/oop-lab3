@@ -1,0 +1,13 @@
+w move_up
+d move_right
+s move_down
+a move_left
+q exit
+e end_turn
+t switch_view
+1 ability_1
+2 ability_2
+3 ability_3
+4 ability_4
+k save
+l load
